@@ -1,0 +1,23 @@
+services:
+  voxcube-stt:
+    build:
+      context: .
+      args:
+        VOXCUBE_EXTRA_ENGINES: "0"
+    ports:
+      - "8900:8900"
+    environment:
+      VOXCUBE_ENGINE: parakeet_onnx
+      VOXCUBE_MODEL: nemo-parakeet-tdt-0.6b-v3
+      VOXCUBE_QUANTIZATION: int8
+      VOXCUBE_THREADS: "4"
+      VOXCUBE_CONCURRENCY: "1"
+      VOXCUBE_MAX_SIZE_MB: "25"
+      VOXCUBE_MAX_DURATION_S: "120"
+      VOXCUBE_WARMUP_ENABLED: "1"
+    volumes:
+      - voxcube_models:/models
+    restart: unless-stopped
+
+volumes:
+  voxcube_models:

@@ -1,0 +1,2 @@
+# Optional CTranslate2 Faster-Whisper engine (opt-in via VOXCUBE_EXTRA_ENGINES=1)
+faster-whisper~=1.1

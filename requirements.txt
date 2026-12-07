@@ -1,0 +1,13 @@
+# --- API & Transport ---
+fastapi~=0.115
+uvicorn[standard]~=0.34
+python-multipart>=0.0.12
+pydantic~=2.11
+httpx~=0.28
+
+# --- Optional MCP endpoint (/mcp) ---
+mcp>=1.30.0,<2
+
+# --- Default PyTorch-free STT Engine (CPU ONNX + Silero VAD) ---
+onnx-asr[cpu,hub]~=0.12
+numpy~=2.2
