@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "voxcube-stt"
 version = "0.1.0"
-description = "PyTorch-free Speech-to-Text FastAPI microservice with pluggable ONNX Parakeet + Silero VAD anti-hallucination gating, Faster-Whisper fallback, and in-memory ffmpeg PCM normalization."
+description = "FastAPI Speech-to-Text service running ONNX Parakeet + Silero VAD on CPU without PyTorch, with ffmpeg pipes and Faster-Whisper fallback."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
